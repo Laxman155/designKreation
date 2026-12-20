@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import AbountUs from '../assets/image/capability1.jpeg'
 import { useNavigate } from 'react-router-dom';
-import kartike from '../assets/image/Kartik3.png'
+import kartike from '../assets/image/kartik3.png'
 import sunil from '../assets/image/sunil.jpeg'
 import Nuzhat from '../assets/image/Nuzhat1.png'
 
