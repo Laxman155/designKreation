@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import AbountUs from '../assets/image/capability1.jpeg'
 import { useNavigate } from 'react-router-dom';
-import kartike from '../assets/image/kartik3.png'
+import kartikeya from '../assets/image/kartikeya.png'
 import sunil from '../assets/image/sunil.jpeg'
 import Nuzhat from '../assets/image/Nuzhat1.png'
 
@@ -85,7 +85,7 @@ export default function AboutUs() {
       role: "Founder & Creative Director",
       // number : "8999214365",
       desc: "Kartikeya Chahar is a Project Manager at Design Kreations with over 4 years of experience in project planning, coordination, site execution, and management of PEB and construction projects.",
-      imgUrl: kartike
+      imgUrl: kartikeya
     },
     
   ];
